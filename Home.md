@@ -50,6 +50,8 @@ Example 2:
 
  
 
+**UNupervised Learning**
+
 
 **Supervised learning vs Unsupervised learning**
 
