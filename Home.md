@@ -92,7 +92,11 @@ x's = input variable /feature
 y's = output variable / target variable 
 
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiR6Jfr4cDUAhWEQyYKHRtXD_oQjRwIBw&url=https%3A%2F%2Fwww.slideshare.net%2Fnarinderk%2Fmachine-learning-what-where-and-how&psig=AFQjCNHOXhhUlOg4CTuMzTfvnGGZZGkRUg&ust=1497647490530091)-------------------------------------------------
+![](https://image.slidesharecdn.com/machinelearningindicthreads-120716033453-phpapp01/95/machine-learning-what-where-and-how-10-728.jpg?cb=1342409791)
+
+
+
+-------------------------------------------------
 
 ![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
 
