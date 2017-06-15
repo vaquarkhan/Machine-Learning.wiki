@@ -28,15 +28,18 @@ Supervised learning and Unsupervised learning.
 - Practical advice for applying learning algorithms 
 
 
-![](http://nyghtowlblog.files.wordpress.com/2014/04/ml_algorithms.png?w=535&h=311)
+
 
 **Supervised learning**
+
 ![](https://lh3.googleusercontent.com/-9Z_ULyt76m8/U_TxkCDaLzI/AAAAAAAACHg/tPSa8XRxaDw/w1002-h859/supervised_learning_flowchart.png)
 
 Housing Price Prediction problem :  
 
 
 **Supervised learning vs Unsupervised learning**
+
+![](http://nyghtowlblog.files.wordpress.com/2014/04/ml_algorithms.png?w=535&h=311)
 
 ![](https://image.slidesharecdn.com/bmvass2014breckonml-140709055858-phpapp01/95/machine-learning-fro-computer-vision-a-whirlwind-of-key-concepts-for-the-uninitiated-7-638.jpg?cb=1405575596)
 
