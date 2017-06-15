@@ -46,11 +46,22 @@ Example 2:
 
 (b) Classification - Given a patient with a tumor, we have to predict whether the tumor is malignant or benign
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsmNBjnJzV89vBCPRHydbko8Xun2jk7NfFP7szSLhWIJyvqkWWtw)
+
+
+
 ![](https://lh3.googleusercontent.com/-9Z_ULyt76m8/U_TxkCDaLzI/AAAAAAAACHg/tPSa8XRxaDw/w1002-h859/supervised_learning_flowchart.png)
 
  
 
 **UNupervised Learning**
+
+
+
+
+
+
+
 
 
 **Supervised learning vs Unsupervised learning**
