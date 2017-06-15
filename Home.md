@@ -7,3 +7,4 @@ A computer program is said to learn from  from experience E with respect to some
   -Tom mitchel
 
 
+![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
