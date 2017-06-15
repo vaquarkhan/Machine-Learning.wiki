@@ -18,6 +18,7 @@ In general, any machine learning problem can be assigned to one of two broad cla
 
 Supervised learning and Unsupervised learning.
 
+--------------------------------------------------------------------------------
 
 
 **Type of Machine learning Algo**
@@ -26,6 +27,8 @@ Supervised learning and Unsupervised learning.
 - Unsupervised learning
 - Reinforcement learning recommend-er systems
 - Practical advice for applying learning algorithms 
+
+--------------------------------------------------------------------------------
 
 
 **Supervised Learning**
@@ -46,12 +49,17 @@ Example 2:
 
 (b) Classification - Given a patient with a tumor, we have to predict whether the tumor is malignant or benign
 
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsmNBjnJzV89vBCPRHydbko8Xun2jk7NfFP7szSLhWIJyvqkWWtw)
+
+
 
 
 
 ![](https://lh3.googleusercontent.com/-9Z_ULyt76m8/U_TxkCDaLzI/AAAAAAAACHg/tPSa8XRxaDw/w1002-h859/supervised_learning_flowchart.png)
 
+
+--------------------------------------------------------------------------------
  
 
 **Unsupervised Learning**
@@ -90,6 +98,7 @@ When the target variable that we’re trying to predict is continuous, such as i
 
 
 
+--------------------------------------------------------------------------------
 
 **Supervised Learning** : Give the "Right Answer" for each examples in the data.
 
@@ -122,7 +131,7 @@ How do we represent h
 
 
 
--------------------------------------------------
+--------------------------------------------------------------------------------
 
 ![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
 
