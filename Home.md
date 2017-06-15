@@ -96,6 +96,10 @@ y's = output variable / target variable
 
 
 
+
+Input feature =x
+Expected output = estimated value of y
+
 -------------------------------------------------
 
 ![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
