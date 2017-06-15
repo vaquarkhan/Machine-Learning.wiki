@@ -54,8 +54,8 @@ Example 2:
 
  
 
-**UNSupervised Learning**
-Unsupervised Learning
+**Unsupervised Learning**
+
 
 Unsupervised learning allows us to approach problems with little or no idea what our results should look like. We can derive structure from data where we don't necessarily know the effect of the variables.
 
