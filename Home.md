@@ -54,7 +54,7 @@ Example 2:
 
  
 
-**UNupervised Learning**
+**UNSupervised Learning**
 
 supervised learning is where you only have input data (X) and no corresponding output variables.
 
