@@ -76,9 +76,25 @@ Non-clustering: The "Cocktail Party Algorithm", allows you to find structure in 
 
 ![](https://image.slidesharecdn.com/bmvass2014breckonml-140709055858-phpapp01/95/machine-learning-fro-computer-vision-a-whirlwind-of-key-concepts-for-the-uninitiated-7-638.jpg?cb=1405575596)
 
+--------------------------------------------------------------------------------
+
+**Supervised Learning** : Give the "Right Answer" for each examples in the data.
+
+**Regression Problem** : Predict real-values output.
+                       : Classifications discrete values output  
+
+
+**Training set ** : Job learn from data to how to behave 
+
+Notation :
+m = Number of training examples
+x's = input variable /feature
+y's = output variable / target variable 
+
+
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiR6Jfr4cDUAhWEQyYKHRtXD_oQjRwIBw&url=https%3A%2F%2Fwww.slideshare.net%2Fnarinderk%2Fmachine-learning-what-where-and-how&psig=AFQjCNHOXhhUlOg4CTuMzTfvnGGZZGkRUg&ust=1497647490530091)-------------------------------------------------
+
 ![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
-
-
 
 Exam:
 * https://github.com/ngavrish/coursera-machine-learning-1
