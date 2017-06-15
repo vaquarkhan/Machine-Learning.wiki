@@ -1,9 +1,9 @@
 Welcome to the Machine-Learning wiki!
 
 Machine Learning is field of study that give computers the ability to learn without being explicitly programmed.
--Samual 
+  -Samual 
 
 A computer program is said to learn from  from experience E with respect to some task T and some performance measures P , if its performance on T ,as measured by P , improves with experience E.
--Tom mitchel
+  -Tom mitchel
 
 
