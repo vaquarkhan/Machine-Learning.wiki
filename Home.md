@@ -20,14 +20,14 @@ Supervised learning and Unsupervised learning.
 
 
 
-**Type of Machine learning Algo **
+**Type of Machine learning Algo**
 
 - Supervised learning
 - Unsupervised learning
 - Reinforcement learning recommend-er systems
 - Practical advice for applying learning algorithms 
 
-![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
+
 ![](http://nyghtowlblog.files.wordpress.com/2014/04/ml_algorithms.png?w=535&h=311)
 
-
+![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
