@@ -80,4 +80,7 @@ Non-clustering: The "Cocktail Party Algorithm", allows you to find structure in 
 
 
 
-Exam:https://github.com/ngavrish/coursera-machine-learning-1
+Exam:
+* https://github.com/ngavrish/coursera-machine-learning-1
+* https://github.com/ngavrish/machine-learning-coursera
+* https://github.com/ngavrish/Coursera-Machine-Learning
