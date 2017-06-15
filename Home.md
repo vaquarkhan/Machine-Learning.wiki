@@ -18,7 +18,10 @@ In general, any machine learning problem can be assigned to one of two broad cla
 
 Supervised learning and Unsupervised learning.
 
+
+
 **Type of Machine learning Algo **
+
 - Supervised learning
 - Unsupervised learning
 - Reinforcement learning recommend-er systems
