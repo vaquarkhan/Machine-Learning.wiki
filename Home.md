@@ -100,6 +100,15 @@ y's = output variable / target variable
 Input feature =x
 Expected output = estimated value of y
 
+How do we represent h 
+
+* h0(x) = @0+@1
+* Linear regression with one variable
+* Univariate linear regression
+
+
+
+
 -------------------------------------------------
 
 ![](http://devzum.com/wp-content/uploads/2015/05/best-machine-learning-cheat-sheets1.jpg)
