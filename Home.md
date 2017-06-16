@@ -119,6 +119,19 @@ y's = output variable / target variable
 ![](https://image.slidesharecdn.com/machinelearningindicthreads-120716033453-phpapp01/95/machine-learning-what-where-and-how-10-728.jpg?cb=1342409791)
 
 
+------------------------------------------------------------------
+
+Cost Function
+
+We can measure the accuracy of our hypothesis function by using a cost function. This takes an average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.
+
+J(θ0,θ1)=12m∑i=1m(y^i−yi)2=12m∑i=1m(hθ(xi)−yi)2
+To break it apart, it is 12 x¯ where x¯ is the mean of the squares of hθ(xi)−yi , or the difference between the predicted value and the actual value.
+
+This function is otherwise called the "Squared error function", or "Mean squared error". The mean is halved (12) as a convenience for the computation of the gradient descent, as the derivative term of the square function will cancel out the 12 term. The following image summarizes what the cost function does:
+
+
+-------------------------------------------------------------------------------
 
 
 Input feature =x
@@ -130,7 +143,7 @@ How do we represent h
 * Linear regression with one variable
 * Univariate linear regression
 
-
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/R2YF5Lj3EeajLxLfjQiSjg_110c901f58043f995a35b31431935290_Screen-Shot-2016-12-02-at-5.23.31-PM.png?expiry=1497744000000&hmac=qMj3UVkPg3PBQZV6qzep5pe5vzjBioJnAtdQp9yCI1E)
 
 
 --------------------------------------------------------------------------------
