@@ -9,6 +9,9 @@ False
 
 Correct
 1 / 1 points
+
+--------------------------------------------------------
+
 2. 
 Data can change over time, in particular we might observe different input/output relationships. In order to account for this we can adapt our learning system to the new data by, for example, training on new examples.
 
@@ -28,6 +31,8 @@ Correct
 
 Correct
 1 / 1 points
+
+--------------------------------------------------------
 3. 
 Which of the following are good reasons for why we are interested in unsupervised learning?
 
@@ -45,6 +50,9 @@ Correct
 
 Correct
 1 / 1 points
+
+--------------------------------------------------------
+
 4. 
 Which of the following tasks are neural networks good at?
 
@@ -64,6 +72,9 @@ Neural networks are good at finding statistical regularities that allow them to 
 
 Correct
 1 / 1 points
+
+--------------------------------------------------------
+
 5. 
 Which number is biggest?
 
@@ -79,6 +90,9 @@ The Greek national debt in euros
 
 Correct
 1 / 1 points
+
+--------------------------------------------------------
+
 6. 
 Which of the following facts provides support for the theory that the local neural circuits in most parts of the cortex all use the same general purpose learning algorithm?
 
