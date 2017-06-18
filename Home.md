@@ -145,6 +145,37 @@ This function is otherwise called the "Squared error function", or "Mean squared
 
 ![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/R2YF5Lj3EeajLxLfjQiSjg_110c901f58043f995a35b31431935290_Screen-Shot-2016-12-02-at-5.23.31-PM.png?expiry=1497744000000&hmac=qMj3UVkPg3PBQZV6qzep5pe5vzjBioJnAtdQp9yCI1E)
 
+---------------------------------------------------------------------
+
+**Cost Function - Intuition I**
+
+If we try to think of it in visual terms, our training data set is scattered on the x-y plane. We are trying to make a straight line (defined by hθ(x)) which passes through these scattered data points.
+
+Our objective is to get the best possible line. The best possible line will be such so that the average squared vertical distances of the scattered points from the line will be the least. Ideally, the line should pass through all the points of our training data set. In such a case, the value of J(θ0,θ1) will be 0. The following example shows the ideal situation where we have a cost function of 0.
+
+
+
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_B8TJZtREea33w76dwnDIg_3e3d4433e32478f8df446d0b6da26c27_Screenshot-2016-10-26-00.57.56.png?expiry=1497916800000&hmac=PaPltmQVOogINAgC-n3dBtWnKv4nRIXRPbXzaymcgRw)
+
+
+
+
+When θ1=1, we get a slope of 1 which goes through every single data point in our model. Conversely, when θ1=0.5, we see the vertical distance from our fit to the data points increase.
+
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/8guexptSEeanbxIMvDC87g_3d86874dfd37b8e3c53c9f6cfa94676c_Screenshot-2016-10-26-01.03.07.png?expiry=1497916800000&hmac=Qn2l7STJHnOxE1b6u41VfGJS837xptVFYQnwCnB4GnA)
+
+
+This increases our cost function to 0.58. Plotting several other points yields to the following graph:
+
+
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/fph0S5tTEeajtg5TyD0vYA_9b28bdfeb34b2d4914d0b64903735cf1_Screenshot-2016-10-26-01.09.05.png?expiry=1497916800000&hmac=wkaC3R81UHLRJwi9L-tHNyKbO01FuighBz-c2LNekMI)
+
+Thus as a goal, we should try to minimize the cost function. In this case, θ1=1 is our global minimum.
+Mark as completed
+
 
 --------------------------------------------------------------------------------
 
