@@ -234,6 +234,33 @@ At each iteration j, one should simultaneously update the parameters θ1,θ2,...
 
 ![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/yr-D1aDMEeai9RKvXdDYag_627e5ab52d5ff941c0fcc741c2b162a0_Screenshot-2016-11-02-00.19.56.png?expiry=1497916800000&hmac=udjBxqveSx9RvjBvwwaztySSqYFhtv5eXHgpeLWChos)
 
+-------------------------------------------------------------------------------
+**Gradient Descent Intuition**
+
+
+In this video we explored the scenario where we used one parameter θ1 and plotted its cost function to implement a gradient descent. Our formula for a single parameter was :
+
+Repeat until convergence:
+
+θ1:=θ1−αddθ1J(θ1)
+Regardless of the slope's sign for ddθ1J(θ1), θ1 eventually converges to its minimum value. The following graph shows that when the slope is negative, the value of θ1 increases and when it is positive, the value of θ1 decreases.
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/SMSIxKGUEeav5QpTGIv-Pg_ad3404010579ac16068105cfdc8e950a_Screenshot-2016-11-03-00.05.06.png?expiry=1497916800000&hmac=tvphFP69CU4DcSR67jTHD53SjPsj0GNoT4ScNliV3vk)
+
+
+On a side note, we should adjust our parameter α to ensure that the gradient descent algorithm converges in a reasonable time. Failure to converge or too much time to obtain the minimum value imply that our step size is wrong.
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/UJpiD6GWEeai9RKvXdDYag_3c3ad6625a2a4ec8456f421a2f4daf2e_Screenshot-2016-11-03-00.05.27.png?expiry=1497916800000&hmac=2cBlLynnDyng5N85HdspMPrmDTDQee29ZryKjvOjUUQ)
+
+
+How does gradient descent converge with a fixed step size α?
+
+The intuition behind the convergence is that ddθ1J(θ1) approaches 0 as we approach the bottom of our convex function. At the minimum, the derivative will always be 0 and thus we get:
+
+θ1:=θ1−α∗0
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/RDcJ-KGXEeaVChLw2Vaaug_cb782d34d272321e88f202940c36afe9_Screenshot-2016-11-03-00.06.00.png?expiry=1497916800000&hmac=c5TgLiJmM_lmAcUTQX8u3ifznCO5l0tBjqzPsmCTh1U)
+
 
 --------------------------------------------------------------------------------
 
